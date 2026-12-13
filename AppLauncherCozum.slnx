@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Çözüm Öğeleri/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="AppLauncher/AppLauncher.csproj" />
+  <Project Path="AppLauncherGU/AppLauncherGU.csproj" Id="671e1fe1-15fc-42a4-ba60-f4d9d99a843a" />
+  <Project Path="AppLauncherTest/AppLauncherTest.csproj" />
+</Solution>

@@ -1,0 +1,19 @@
+# Derleme çıktıları
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio dosyaları
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Paket ve log dosyaları
+packages/
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
